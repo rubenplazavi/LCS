@@ -1,4 +1,4 @@
-function algoritmoRecursivo(cadena1, cadena2){
+function recursivo(cadena1, cadena2){
     //caso base, fin de la recursión
     if(cadena1.length === 0 || cadena2.length === 0){
         return "";
@@ -8,6 +8,7 @@ function algoritmoRecursivo(cadena1, cadena2){
     let ultimo1 = cadena1.slice(-1);
     let ultimo2 = cadena2.slice(-1);
 
+    //Si el último carácter coincide, lo sacamos para ir completando el LCS (Longest Commmon Subsequence) y volvemos al algoritmo recursivo
     if(ultimo1 === ultimo2){
         return algoritmoRecursivo(
             cadena1.slice(0,-1), 
@@ -24,3 +25,5 @@ function algoritmoRecursivo(cadena1, cadena2){
         ? opcion1 
         : opcion2;
 }
+
+export default recursivo;
