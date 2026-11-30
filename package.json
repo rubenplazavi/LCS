@@ -1,0 +1,11 @@
+{
+  "name": "Algoritmos-LCS",
+  "version": "1.0.0",
+  "description": "Implementacion de tres algoritmos LCS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "memory-test": "node experimentos/memoria.js",
+    "cpu-test": "node experimentos/memoria.js"
+  }
+}
