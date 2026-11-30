@@ -13,7 +13,7 @@ function generarCadena(longitud) {
 
 function generarParejas() {
 
-    const longitudes = [5, 50, 100, 500, 1000];
+    const longitudes = [5, 8, 20, 100, 1000];
 
     return longitudes.map((longitud, index) => ({
         id: index + 1,
